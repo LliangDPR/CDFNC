@@ -3,14 +3,14 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dem-simclr"
+name = "cdfnc"
 version = "0.1.0"
-description = "Reproducible contrastive representation learning for digital elevation models"
+description = "Cross-Domain False-Negative Cancellation for contrastive representation learning on digital elevation models"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 authors = [
-  { name = "Replace with the authors' names" }
+  { name = "Liang Liang" }
 ]
 dependencies = [
   "numpy>=1.24",

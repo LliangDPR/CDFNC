@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated article."
-title: "DEM-SimCLR"
+message: "If you use this software, please cite this software release."
+title: "Cross-Domain False-Negative Cancellation (CDFNC)"
 type: software
 version: 0.1.0
 date-released: 2026-12-04
 authors:
-  - family-names: "Replace"
-    given-names: "Author"
+  - family-names: "Liang"
+    given-names: "Liang"
 license: MIT
-repository-code: "https://github.com/REPLACE/REPLACE"
+repository-code: "https://github.com/LliangDPR/CDFNC.git"
 
