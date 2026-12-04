@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: "DEM-SimCLR"
+type: software
+version: 0.1.0
+date-released: 2026-12-04
+authors:
+  - family-names: "Replace"
+    given-names: "Author"
+license: MIT
+repository-code: "https://github.com/REPLACE/REPLACE"
+

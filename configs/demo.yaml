@@ -1,0 +1,39 @@
+seed: 42
+
+data:
+  patch_size: 32
+  stride: 16
+  min_valid_fraction: 0.95
+  min_elevation_range: 1.0
+  min_standard_deviation: 0.1
+  augmentation:
+    crop_scale_min: 0.80
+    horizontal_flip_probability: 0.50
+    vertical_flip_probability: 0.50
+    rotation_probability: 0.75
+    noise_probability: 0.50
+    noise_standard_deviation: 0.005
+
+model:
+  backbone: resnet18
+  fine_grained_stem: true
+  pretrained: false
+  hidden_dimension: 64
+  output_dimension: 32
+  dropout: 0.0
+  temperature: 0.10
+  false_negative_similarity_threshold: 0.80
+
+training:
+  epochs: 1
+  batch_size: 8
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  validation_fraction: 0.25
+  num_workers: 0
+  gradient_clip_norm: 1.0
+  balance_regions: true
+  feature_std_weight: 0.02
+  covariance_weight: 0.001
+  target_feature_std: 0.50
+
